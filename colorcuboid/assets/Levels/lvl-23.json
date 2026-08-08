@@ -1,0 +1,243 @@
+{
+    "width": 7,
+    "height": 9,
+    "cells": [
+        "#######",
+        "#.....#",
+        "#.....#",
+        "......#",
+        "#.....#",
+        "......#",
+        "#......",
+        "#.....#",
+        "#.....#"
+    ],
+    "exits": [{
+            "x": 0,
+            "y": 3,
+            "color": "cyan",
+            "dir": {
+                "x": -1,
+                "y": 0
+            }
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "color": "orange",
+            "dir": {
+                "x": -1,
+                "y": 0
+            }
+        },
+        {
+            "x": 6,
+            "y": 6,
+            "color": "blue",
+            "dir": {
+                "x": 1,
+                "y": 0
+            }
+        },
+        {
+            "x": 1,
+            "y": 8,
+            "color": "pink",
+            "dir": {
+                "x": 0,
+                "y": 1
+            }
+        },
+        {
+            "x": 2,
+            "y": 8,
+            "color": "purple",
+            "dir": {
+                "x": 0,
+                "y": 1
+            }
+        },
+        {
+            "x": 3,
+            "y": 8,
+            "color": "yellow",
+            "dir": {
+                "x": 0,
+                "y": 1
+            },
+            "cells": [{
+                    "x": 3,
+                    "y": 8
+                },
+                {
+                    "x": 4,
+                    "y": 8
+                }
+            ]
+        },
+        {
+            "x": 5,
+            "y": 8,
+            "color": "red",
+            "dir": {
+                "x": 0,
+                "y": 1
+            }
+        }
+    ],
+    "blocks": [{
+            "id": "purple",
+            "color": "purple",
+            "pos": {
+                "x": 2,
+                "y": 1
+            },
+            "dims": {
+                "x": 1,
+                "y": 1,
+                "z": 3
+            },
+            "allowed": "vertical"
+        },
+        {
+            "id": "yellow",
+            "color": "yellow",
+            "pos": {
+                "x": 3,
+                "y": 1
+            },
+            "dims": {
+                "x": 2,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "vertical"
+        },
+        {
+            "id": "red",
+            "color": "red",
+            "pos": {
+                "x": 5,
+                "y": 1
+            },
+            "dims": {
+                "x": 1,
+                "y": 1,
+                "z": 3
+            },
+            "allowed": "vertical"
+        },
+        {
+            "id": "pink",
+            "color": "pink",
+            "pos": {
+                "x": 1,
+                "y": 3
+            },
+            "dims": {
+                "x": 1,
+                "y": 1,
+                "z": 2
+            },
+            "allowed": "vertical"
+        },
+        {
+            "id": "cyan_1",
+            "color": "cyan",
+            "pos": {
+                "x": 4,
+                "y": 3
+            },
+            "dims": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "horizontal"
+        },
+        {
+            "id": "blue_1",
+            "color": "blue",
+            "pos": {
+                "x": 3,
+                "y": 4
+            },
+            "dims": {
+                "x": 2,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "orange_1",
+            "color": "orange",
+            "pos": {
+                "x": 4,
+                "y": 5
+            },
+            "dims": {
+                "x": 2,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "horizontal"
+        },
+        {
+            "id": "blue_2",
+            "color": "blue",
+            "pos": {
+                "x": 2,
+                "y": 6
+            },
+            "dims": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "horizontal"
+        },
+        {
+            "id": "cyan_2",
+            "color": "cyan",
+            "pos": {
+                "x": 3,
+                "y": 6
+            },
+            "dims": {
+                "x": 3,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "blue_3",
+            "color": "blue",
+            "pos": {
+                "x": 1,
+                "y": 7
+            },
+            "dims": {
+                "x": 2,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "orange_2",
+            "color": "orange",
+            "pos": {
+                "x": 5,
+                "y": 7
+            },
+            "dims": {
+                "x": 1,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        }
+    ]
+}

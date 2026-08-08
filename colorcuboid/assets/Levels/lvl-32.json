@@ -1,0 +1,350 @@
+{
+    "width": 8,
+    "height": 10,
+    "cells": [
+        "########",
+        "#......#",
+        "#......#",
+        "#......#",
+        "#......#",
+        "#......#",
+        "#......#",
+        "#......#",
+        "#......#",
+        "########"
+    ],
+    "exits": [{
+            "x": 0,
+            "y": 1,
+            "color": "green",
+            "dir": {
+                "x": -1,
+                "y": 0
+            }
+        },
+        {
+            "x": 0,
+            "y": 3,
+            "color": "red",
+            "dir": {
+                "x": -1,
+                "y": 0
+            },
+            "cells": [{
+                    "x": 0,
+                    "y": 3
+                },
+                {
+                    "x": 0,
+                    "y": 4
+                }
+            ]
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "color": "purple",
+            "dir": {
+                "x": -1,
+                "y": 0
+            },
+            "cells": [{
+                    "x": 0,
+                    "y": 6
+                },
+                {
+                    "x": 0,
+                    "y": 7
+                }
+            ]
+        },
+        {
+            "x": 7,
+            "y": 1,
+            "color": "green_dark",
+            "dir": {
+                "x": 1,
+                "y": 0
+            },
+            "cells": [{
+                    "x": 7,
+                    "y": 1
+                },
+                {
+                    "x": 7,
+                    "y": 2
+                }
+            ]
+        },
+        {
+            "x": 7,
+            "y": 4,
+            "color": "pink",
+            "dir": {
+                "x": 1,
+                "y": 0
+            }
+        },
+        {
+            "x": 7,
+            "y": 6,
+            "color": "cyan",
+            "dir": {
+                "x": 1,
+                "y": 0
+            },
+            "cells": [{
+                    "x": 7,
+                    "y": 6
+                },
+                {
+                    "x": 7,
+                    "y": 7
+                },
+                {
+                    "x": 7,
+                    "y": 8
+                }
+            ]
+        },
+        {
+            "x": 1,
+            "y": 9,
+            "color": "yellow",
+            "dir": {
+                "x": 0,
+                "y": 1
+            },
+            "cells": [{
+                    "x": 1,
+                    "y": 9
+                },
+                {
+                    "x": 2,
+                    "y": 9
+                },
+                {
+                    "x": 3,
+                    "y": 9
+                }
+            ]
+        },
+        {
+            "x": 5,
+            "y": 9,
+            "color": "orange",
+            "dir": {
+                "x": 0,
+                "y": 1
+            },
+            "cells": [{
+                    "x": 5,
+                    "y": 9
+                },
+                {
+                    "x": 6,
+                    "y": 9
+                }
+            ]
+        }
+    ],
+    "blocks": [{
+            "id": "cage_green_dark_red_1",
+            "color": "green_dark",
+            "innerColor": "red",
+            "pos": {
+                "x": 1,
+                "y": 1
+            },
+            "dims": {
+                "x": 1,
+                "y": 1,
+                "z": 3
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "yellow",
+            "color": "yellow",
+            "pos": {
+                "x": 2,
+                "y": 1
+            },
+            "dims": {
+                "x": 2,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "vertical"
+        },
+        {
+            "id": "cage_green_dark_red_2",
+            "color": "green_dark",
+            "innerColor": "red",
+            "pos": {
+                "x": 4,
+                "y": 1
+            },
+            "dims": {
+                "x": 2,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "cage_pink_cyan",
+            "color": "pink",
+            "innerColor": "cyan",
+            "pos": {
+                "x": 3,
+                "y": 2
+            },
+            "dims": {
+                "x": 1,
+                "y": 1,
+                "z": 3
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "green_1",
+            "color": "green",
+            "pos": {
+                "x": 4,
+                "y": 2
+            },
+            "dims": {
+                "x": 1,
+                "y": 1,
+                "z": 2
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "cage_green_pink",
+            "color": "green",
+            "innerColor": "pink",
+            "pos": {
+                "x": 1,
+                "y": 4
+            },
+            "dims": {
+                "x": 2,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "red",
+            "color": "red",
+            "pos": {
+                "x": 6,
+                "y": 3
+            },
+            "dims": {
+                "x": 1,
+                "y": 1,
+                "z": 2
+            },
+            "allowed": "horizontal"
+        },
+        {
+            "id": "green_2",
+            "color": "green",
+            "pos": {
+                "x": 5,
+                "y": 5
+            },
+            "dims": {
+                "x": 2,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "cage_yellow_purple",
+            "color": "yellow",
+            "innerColor": "purple",
+            "pos": {
+                "x": 1,
+                "y": 6
+            },
+            "dims": {
+                "x": 1,
+                "y": 1,
+                "z": 3
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "orange",
+            "color": "orange",
+            "pos": {
+                "x": 2,
+                "y": 7
+            },
+            "dims": {
+                "x": 2,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "cage_purple_orange_1",
+            "color": "purple",
+            "innerColor": "orange",
+            "pos": {
+                "x": 5,
+                "y": 6
+            },
+            "dims": {
+                "x": 1,
+                "y": 1,
+                "z": 2
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "cage_cyan_pink",
+            "color": "cyan",
+            "innerColor": "pink",
+            "pos": {
+                "x": 2,
+                "y": 8
+            },
+            "dims": {
+                "x": 3,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "cage_purple_orange_2",
+            "color": "purple",
+            "innerColor": "orange",
+            "pos": {
+                "x": 5,
+                "y": 8
+            },
+            "dims": {
+                "x": 2,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        }
+    ],
+    "tutorial": {
+        "blockId": "green_2",
+        "direction": "left",
+        "handOffsetX": 25,
+        "handOffsetY": 30,
+        "clickEffectOffsetX": -25,
+        "clickEffectOffsetY": -30
+    }
+}

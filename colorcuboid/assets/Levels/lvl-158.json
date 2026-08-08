@@ -1,0 +1,828 @@
+{
+  "width": 11,
+  "height": 11,
+  "cells": [
+    "###########",
+    "#.........#",
+    "#.........#",
+    "#.........#",
+    "#.........#",
+    "#.........#",
+    "#.........#",
+    "#.........#",
+    "#.........#",
+    "#.........#",
+    "###########"
+  ],
+  "exits": [
+    {
+      "x": 5,
+      "y": 0,
+      "color": "turquoise_dark",
+      "dir": {
+        "x": 0,
+        "y": -1
+      }
+    },
+    {
+      "x": 10,
+      "y": 1,
+      "color": "yellow",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 10,
+      "y": 2,
+      "color": "blue_light",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 10,
+      "y": 3,
+      "color": "green",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 10,
+      "y": 4,
+      "color": "blue",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 10,
+      "y": 5,
+      "color": "pink",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 10,
+      "y": 6,
+      "color": "purple",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 10,
+      "y": 7,
+      "color": "red",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 10,
+      "y": 8,
+      "color": "green_dark",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 10,
+      "y": 9,
+      "color": "orange",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 5,
+      "y": 10,
+      "color": "cyan",
+      "dir": {
+        "x": 0,
+        "y": 1
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "pink",
+      "color": "pink",
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "dims": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "red",
+      "color": "red",
+      "pos": {
+        "x": 1,
+        "y": 2
+      },
+      "dims": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "orange",
+      "color": "orange",
+      "pos": {
+        "x": 1,
+        "y": 3
+      },
+      "dims": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "yellow",
+      "color": "yellow",
+      "pos": {
+        "x": 1,
+        "y": 4
+      },
+      "dims": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "green",
+      "color": "green",
+      "pos": {
+        "x": 1,
+        "y": 5
+      },
+      "dims": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "green_dark",
+      "color": "green_dark",
+      "pos": {
+        "x": 1,
+        "y": 6
+      },
+      "dims": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "blue_light",
+      "color": "blue_light",
+      "pos": {
+        "x": 1,
+        "y": 7
+      },
+      "dims": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "blue",
+      "color": "blue",
+      "pos": {
+        "x": 1,
+        "y": 8
+      },
+      "dims": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "purple",
+      "color": "purple",
+      "pos": {
+        "x": 1,
+        "y": 9
+      },
+      "dims": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_center_1",
+      "color": "cyan",
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_center_2",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 5,
+        "y": 2
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_center_3",
+      "color": "cyan",
+      "pos": {
+        "x": 5,
+        "y": 3
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_center_4",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 5,
+        "y": 4
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_center_5",
+      "color": "cyan",
+      "pos": {
+        "x": 5,
+        "y": 5
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 2
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_1",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 6,
+        "y": 1
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_1",
+      "color": "cyan",
+      "pos": {
+        "x": 7,
+        "y": 1
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_2",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 8,
+        "y": 1
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_2",
+      "color": "cyan",
+      "pos": {
+        "x": 9,
+        "y": 1
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_3",
+      "color": "cyan",
+      "pos": {
+        "x": 6,
+        "y": 2
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_3",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 7,
+        "y": 2
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_4",
+      "color": "cyan",
+      "pos": {
+        "x": 8,
+        "y": 2
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_4",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 9,
+        "y": 2
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_5",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 6,
+        "y": 3
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_5",
+      "color": "cyan",
+      "pos": {
+        "x": 7,
+        "y": 3
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_6",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 8,
+        "y": 3
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_6",
+      "color": "cyan",
+      "pos": {
+        "x": 9,
+        "y": 3
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_7",
+      "color": "cyan",
+      "pos": {
+        "x": 6,
+        "y": 4
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_7",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 7,
+        "y": 4
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_8",
+      "color": "cyan",
+      "pos": {
+        "x": 8,
+        "y": 4
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_8",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 9,
+        "y": 4
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_17",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 6,
+        "y": 5
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_17",
+      "color": "cyan",
+      "pos": {
+        "x": 7,
+        "y": 5
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_18",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 8,
+        "y": 5
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_18",
+      "color": "cyan",
+      "pos": {
+        "x": 9,
+        "y": 5
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_9",
+      "color": "cyan",
+      "pos": {
+        "x": 6,
+        "y": 6
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_9",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 7,
+        "y": 6
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_10",
+      "color": "cyan",
+      "pos": {
+        "x": 8,
+        "y": 6
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_10",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 9,
+        "y": 6
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_11",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 6,
+        "y": 7
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_11",
+      "color": "cyan",
+      "pos": {
+        "x": 7,
+        "y": 7
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_12",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 8,
+        "y": 7
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_12",
+      "color": "cyan",
+      "pos": {
+        "x": 9,
+        "y": 7
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_13",
+      "color": "cyan",
+      "pos": {
+        "x": 6,
+        "y": 8
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_13",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 7,
+        "y": 8
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_14",
+      "color": "cyan",
+      "pos": {
+        "x": 8,
+        "y": 8
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_14",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 9,
+        "y": 8
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_15",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 6,
+        "y": 9
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_15",
+      "color": "cyan",
+      "pos": {
+        "x": 7,
+        "y": 9
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan_16",
+      "color": "turquoise_dark",
+      "pos": {
+        "x": 8,
+        "y": 9
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "turquoise_dark_16",
+      "color": "cyan",
+      "pos": {
+        "x": 9,
+        "y": 9
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    }
+  ],
+   "tutorial": {
+        "blockId": "cyan_center_5",
+        "direction": "down",
+        "handOffsetX": 25,
+        "handOffsetY": 30,
+        "clickEffectOffsetX": -25,
+        "clickEffectOffsetY": -30
+    }
+}

@@ -1,0 +1,155 @@
+{
+    "width": 6,
+    "height": 9,
+    "cells": [
+        "######",
+        "#....#",
+        "#....#",
+        "#....#",
+        "#....#",
+        "#....#",
+        "#....#",
+        "#....#",
+        "######"
+    ],
+    "exits": [{
+            "x": 5,
+            "y": 2,
+            "color": "pink",
+            "dir": {
+                "x": 1,
+                "y": 0
+            }
+        },
+        {
+            "x": 5,
+            "y": 3,
+            "color": "red",
+            "dir": {
+                "x": 1,
+                "y": 0
+            }
+        },
+        {
+            "x": 5,
+            "y": 4,
+            "color": "blue",
+            "dir": {
+                "x": 1,
+                "y": 0
+            }
+        },
+        {
+            "x": 0,
+            "y": 4,
+            "color": "purple",
+            "dir": {
+                "x": -1,
+                "y": 0
+            }
+        },
+        {
+            "x": 0,
+            "y": 5,
+            "color": "orange",
+            "dir": {
+                "x": -1,
+                "y": 0
+            }
+        },
+        {
+            "x": 0,
+            "y": 6,
+            "color": "cyan",
+            "dir": {
+                "x": -1,
+                "y": 0
+            }
+        }
+    ],
+    "blocks": [{
+            "id": "cyan",
+            "color": "cyan",
+            "pos": {
+                "x": 1,
+                "y": 1
+            },
+            "dims": {
+                "x": 4,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "orange",
+            "color": "orange",
+            "pos": {
+                "x": 1,
+                "y": 2
+            },
+            "dims": {
+                "x": 4,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "purple",
+            "color": "purple",
+            "pos": {
+                "x": 1,
+                "y": 3
+            },
+            "dims": {
+                "x": 4,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "red",
+            "color": "red",
+            "pos": {
+                "x": 1,
+                "y": 4
+            },
+            "dims": {
+                "x": 4,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "blue",
+            "color": "blue",
+            "pos": {
+                "x": 1,
+                "y": 5
+            },
+            "dims": {
+                "x": 4,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        },
+        {
+            "id": "pink",
+            "color": "pink",
+            "pos": {
+                "x": 1,
+                "y": 7
+            },
+            "dims": {
+                "x": 4,
+                "y": 1,
+                "z": 1
+            },
+            "allowed": "all"
+        }
+    ]
+}

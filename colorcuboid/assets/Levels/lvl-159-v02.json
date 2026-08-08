@@ -1,0 +1,399 @@
+{
+  "width": 8,
+  "height": 10,
+  "cells": [
+    "########",
+    "#......#",
+    "#......#",
+    "#......#",
+    "#......#",
+    "#......#",
+    "#......#",
+    "#......#",
+    "#......#",
+    "########"
+  ],
+  "exits": [
+    {
+      "x": 7,
+      "y": 1,
+      "color": "blue_light",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "color": "red",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "color": "blue",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 7,
+      "y": 4,
+      "color": "orange",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 7,
+      "y": 5,
+      "color": "purple",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 7,
+      "y": 6,
+      "color": "green_dark",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 7,
+      "y": 7,
+      "color": "pink",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 7,
+      "y": 8,
+      "color": "green",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 1,
+      "y": 9,
+      "color": "yellow",
+      "dir": {
+        "x": 0,
+        "y": 1
+      },
+      "cells": [
+        {
+          "x": 1,
+          "y": 9
+        },
+        {
+          "x": 2,
+          "y": 9
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "yellow_1",
+      "color": "yellow",
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "red",
+      "color": "red",
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "green_1",
+      "color": "green",
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "orange_1",
+      "color": "orange",
+      "pos": {
+        "x": 1,
+        "y": 2
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "green_dark_1",
+      "color": "green_dark",
+      "pos": {
+        "x": 3,
+        "y": 2
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "blue_light_1",
+      "color": "blue_light",
+      "pos": {
+        "x": 5,
+        "y": 2
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "blue",
+      "color": "blue",
+      "pos": {
+        "x": 1,
+        "y": 3
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "pink_1",
+      "color": "pink",
+      "pos": {
+        "x": 3,
+        "y": 3
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "purple_1",
+      "color": "purple",
+      "pos": {
+        "x": 5,
+        "y": 3
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "yellow_2",
+      "color": "yellow",
+      "pos": {
+        "x": 1,
+        "y": 4
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "green_2",
+      "color": "green",
+      "pos": {
+        "x": 3,
+        "y": 4
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "orange_2",
+      "color": "orange",
+      "pos": {
+        "x": 5,
+        "y": 4
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "pink_2",
+      "color": "pink",
+      "pos": {
+        "x": 3,
+        "y": 5
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "blue_light_2",
+      "color": "blue_light",
+      "pos": {
+        "x": 5,
+        "y": 5
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "blue_light_3",
+      "color": "blue_light",
+      "pos": {
+        "x": 3,
+        "y": 6
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "green_dark_2",
+      "color": "green_dark",
+      "pos": {
+        "x": 5,
+        "y": 6
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "orange_3",
+      "color": "orange",
+      "pos": {
+        "x": 3,
+        "y": 7
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "red_2",
+      "color": "red",
+      "pos": {
+        "x": 5,
+        "y": 7
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "purple_2",
+      "color": "purple",
+      "pos": {
+        "x": 3,
+        "y": 8
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "pink_3",
+      "color": "pink",
+      "pos": {
+        "x": 5,
+        "y": 8
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    }
+  ],
+      "tutorial": {
+        "blockId": "yellow_2",
+        "direction": "down",
+        "handOffsetX": 25,
+        "handOffsetY": 30,
+        "clickEffectOffsetX": -25,
+        "clickEffectOffsetY": -30
+    }
+}

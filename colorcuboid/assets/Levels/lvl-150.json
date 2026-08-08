@@ -1,0 +1,180 @@
+{
+  "width": 8,
+  "height": 9,
+  "cells": [
+    "########",
+    "#......#",
+    "#......#",
+    "#......#",
+    "#......#",
+    "#......#",
+    "#......#",
+    "#......#",
+    "########"
+  ],
+  "exits": [
+    {
+      "x": 0,
+      "y": 3,
+      "color": "pink",
+      "dir": {
+        "x": -1,
+        "y": 0
+      }
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "color": "cyan",
+      "dir": {
+        "x": -1,
+        "y": 0
+      },
+      "cells": [
+        {
+          "x": 0,
+          "y": 5
+        },
+        {
+          "x": 0,
+          "y": 6
+        },
+        {
+          "x": 0,
+          "y": 7
+        }
+      ]
+    },
+    {
+      "x": 7,
+      "y": 3,
+      "color": "blue",
+      "dir": {
+        "x": 1,
+        "y": 0
+      }
+    },
+    {
+      "x": 7,
+      "y": 5,
+      "color": "purple",
+      "dir": {
+        "x": 1,
+        "y": 0
+      },
+      "cells": [
+        {
+          "x": 7,
+          "y": 5
+        },
+        {
+          "x": 7,
+          "y": 6
+        },
+        {
+          "x": 7,
+          "y": 7
+        }
+      ]
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "color": "green",
+      "dir": {
+        "x": 0,
+        "y": 1
+      },
+      "cells": [
+        {
+          "x": 3,
+          "y": 8
+        },
+        {
+          "x": 4,
+          "y": 8
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "pink",
+      "color": "pink",
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "dims": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "blue",
+      "color": "blue",
+      "pos": {
+        "x": 3,
+        "y": 2
+      },
+      "dims": {
+        "x": 4,
+        "y": 1,
+        "z": 1
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "green",
+      "color": "green",
+      "pos": {
+        "x": 3,
+        "y": 3
+      },
+      "dims": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "cyan",
+      "color": "cyan",
+      "pos": {
+        "x": 3,
+        "y": 5
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 3
+      },
+      "allowed": "all"
+    },
+    {
+      "id": "purple",
+      "color": "purple",
+      "pos": {
+        "x": 4,
+        "y": 5
+      },
+      "dims": {
+        "x": 1,
+        "y": 1,
+        "z": 3
+      },
+      "allowed": "all"
+    }
+  ],
+      "tutorial": {
+        "blockId": "purple",
+        "direction": "right",
+        "handOffsetX": 25,
+        "handOffsetY": 30,
+        "clickEffectOffsetX": -25,
+        "clickEffectOffsetY": -30
+    }
+}
